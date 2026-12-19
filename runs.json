@@ -103,5 +103,26 @@
 "gpu": null,
 "items_ok": 0,
 "items_failed": 0
+},
+{
+"leg": "snapshot-1",
+"job": "snapshot",
+"status": "needs-setup",
+"start": "2026-12-19T22:09:18Z",
+"end": "2026-12-19T22:09:18Z",
+"issue": null,
+"pr": null,
+"merged": null,
+"model": null,
+"review": null,
+"rounds": null,
+"verify": null,
+"verdict": null,
+"emitted": 0,
+"run": "50545984292",
+"reason": "add the secret KAGGLE_API_TOKEN (or KAGGLE_USERNAME and KAGGLE_KEY), for the store",
+"gpu": null,
+"items_ok": 0,
+"items_failed": 0
 }
 ]
