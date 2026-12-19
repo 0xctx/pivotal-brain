@@ -39,14 +39,14 @@
  "snapshot": {
   "every": "6h",
   "kind": "script",
-  "last_end": "2026-12-19T07:55:12Z",
-  "last_start": "2026-12-19T07:54:46Z",
+  "last_end": "2026-12-19T14:11:18Z",
+  "last_start": "2026-12-19T14:10:52Z",
   "last_status": "needs-setup",
   "missing": [
    "KAGGLE_API_TOKEN (or KAGGLE_USERNAME and KAGGLE_KEY), for the store"
   ],
   "reason": "add the secret KAGGLE_API_TOKEN (or KAGGLE_USERNAME and KAGGLE_KEY), for the store",
-  "run": "50462246670",
+  "run": "50497189605",
   "waiting": {}
  }
 }
