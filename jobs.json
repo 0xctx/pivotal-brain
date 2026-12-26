@@ -2,14 +2,14 @@
  "checkin": {
   "every": "1d",
   "kind": "script",
-  "last_end": "2026-12-25T10:32:34Z",
-  "last_start": "2026-12-25T10:32:13Z",
+  "last_end": "2026-12-26T16:25:34Z",
+  "last_start": "2026-12-26T16:25:07Z",
   "last_status": "needs-setup",
   "missing": [
    "CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY"
   ],
   "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY or GROQ_API_KEY",
-  "run": "51771001034",
+  "run": "51974964336",
   "waiting": {}
  },
  "doctor": {
@@ -39,14 +39,14 @@
  "snapshot": {
   "every": "6h",
   "kind": "script",
-  "last_end": "2026-12-26T09:58:46Z",
-  "last_start": "2026-12-26T09:58:28Z",
+  "last_end": "2026-12-26T16:25:34Z",
+  "last_start": "2026-12-26T16:25:03Z",
   "last_status": "needs-setup",
   "missing": [
    "KAGGLE_API_TOKEN (or KAGGLE_USERNAME and KAGGLE_KEY), for the store"
   ],
   "reason": "add the secret KAGGLE_API_TOKEN (or KAGGLE_USERNAME and KAGGLE_KEY), for the store",
-  "run": "51931420385",
+  "run": "51974964336",
   "waiting": {}
  }
 }
