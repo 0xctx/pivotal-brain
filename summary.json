@@ -1,14 +1,14 @@
 {
  "jobs": {
   "checkin": {
-   "every": null,
-   "kind": null,
-   "last_end": null,
-   "last_start": null,
-   "last_status": null,
+   "every": "1d",
+   "kind": "script",
+   "last_end": "2026-12-30T06:26:58Z",
+   "last_start": "2026-12-30T06:26:39Z",
+   "last_status": "needs-setup",
    "next_try": null,
-   "reason": null,
-   "waiting": null
+   "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY",
+   "waiting": {}
   },
   "file": {
    "every": null,
@@ -21,27 +21,91 @@
    "waiting": null
   },
   "review": {
-   "every": null,
-   "kind": null,
-   "last_end": null,
-   "last_start": null,
-   "last_status": null,
+   "every": "7d",
+   "kind": "agent",
+   "last_end": "2026-12-30T06:26:58Z",
+   "last_start": "2026-12-30T06:26:37Z",
+   "last_status": "needs-setup",
    "next_try": null,
-   "reason": null,
-   "waiting": null
+   "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY, KAGGLE_API_TOKEN (or KAGGLE_USERNAME and KAGGLE_KEY), for the store",
+   "waiting": {}
   },
   "snapshot": {
-   "every": null,
-   "kind": null,
-   "last_end": null,
-   "last_start": null,
-   "last_status": null,
+   "every": "6h",
+   "kind": "script",
+   "last_end": "2026-12-30T06:26:58Z",
+   "last_start": "2026-12-30T06:26:38Z",
+   "last_status": "needs-setup",
    "next_try": null,
-   "reason": null,
-   "waiting": null
+   "reason": "add the secret KAGGLE_API_TOKEN (or KAGGLE_USERNAME and KAGGLE_KEY), for the store",
+   "waiting": {}
   }
  },
- "runs": [],
+ "runs": [
+  {
+   "emitted": 0,
+   "end": "2026-12-30T06:26:38Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "snapshot",
+   "leg": "snapshot-1",
+   "merged": null,
+   "model": null,
+   "pr": null,
+   "reason": "add the secret KAGGLE_API_TOKEN (or KAGGLE_USERNAME and KAGGLE_KEY), for the store",
+   "review": null,
+   "rounds": null,
+   "run": "52694623929",
+   "start": "2026-12-30T06:26:38Z",
+   "status": "needs-setup",
+   "verdict": null,
+   "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2026-12-30T06:26:37Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "review",
+   "leg": "review-1",
+   "merged": null,
+   "model": "coder",
+   "pr": null,
+   "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY, KAGGLE_API_TOKEN (or KAGGLE_USERNAME and KAGGLE_KEY), for the store",
+   "review": "checker",
+   "rounds": 0,
+   "run": "52694623929",
+   "start": "2026-12-30T06:26:37Z",
+   "status": "needs-setup",
+   "verdict": null,
+   "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2026-12-30T06:26:39Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "checkin",
+   "leg": "checkin-1",
+   "merged": null,
+   "model": null,
+   "pr": null,
+   "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY",
+   "review": null,
+   "rounds": null,
+   "run": "52694623929",
+   "start": "2026-12-30T06:26:39Z",
+   "status": "needs-setup",
+   "verdict": null,
+   "verify": null
+  }
+ ],
  "schema": 1,
- "updated": "2026-12-30T04:29:47Z"
+ "updated": "2026-12-30T06:26:58Z"
 }

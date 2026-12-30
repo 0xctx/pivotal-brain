@@ -1,8 +1,19 @@
 {
  "checkin": {
+  "defer_since": null,
+  "defers": 0,
+  "every": "1d",
+  "kind": "script",
+  "last_end": "2026-12-30T06:26:58Z",
+  "last_start": "2026-12-30T06:26:39Z",
+  "last_status": "needs-setup",
   "missing": [
    "CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY"
-  ]
+  ],
+  "next_try": null,
+  "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY",
+  "run": "52694623929",
+  "waiting": {}
  },
  "doctor": {
   "kind": "doctor",
@@ -15,14 +26,36 @@
   ]
  },
  "review": {
+  "defer_since": null,
+  "defers": 0,
+  "every": "7d",
+  "kind": "agent",
+  "last_end": "2026-12-30T06:26:58Z",
+  "last_start": "2026-12-30T06:26:37Z",
+  "last_status": "needs-setup",
   "missing": [
    "CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY",
    "KAGGLE_API_TOKEN (or KAGGLE_USERNAME and KAGGLE_KEY), for the store"
-  ]
+  ],
+  "next_try": null,
+  "reason": "add the secret CLOUDFLARE_AI_API_KEY or GEMINI_API_KEY, KAGGLE_API_TOKEN (or KAGGLE_USERNAME and KAGGLE_KEY), for the store",
+  "run": "52694623929",
+  "waiting": {}
  },
  "snapshot": {
+  "defer_since": null,
+  "defers": 0,
+  "every": "6h",
+  "kind": "script",
+  "last_end": "2026-12-30T06:26:58Z",
+  "last_start": "2026-12-30T06:26:38Z",
+  "last_status": "needs-setup",
   "missing": [
    "KAGGLE_API_TOKEN (or KAGGLE_USERNAME and KAGGLE_KEY), for the store"
-  ]
+  ],
+  "next_try": null,
+  "reason": "add the secret KAGGLE_API_TOKEN (or KAGGLE_USERNAME and KAGGLE_KEY), for the store",
+  "run": "52694623929",
+  "waiting": {}
  }
 }
